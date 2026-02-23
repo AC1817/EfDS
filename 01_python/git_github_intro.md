@@ -10,7 +10,7 @@
 - shared development with other contributors (programmers, supervisors, etc.)
 - different states (snapshots) of the project exist on different computers
 
-## Git
+## Git with it
 
 - "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
 - https://git-scm.com/
