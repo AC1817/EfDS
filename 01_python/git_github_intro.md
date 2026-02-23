@@ -10,13 +10,12 @@
 - shared development with other contributors (programmers, supervisors, etc.)
 - different states (snapshots) of the project exist on different computers
 
-## Git with it
-
+## Git with it 
 - "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
 - https://git-scm.com/
 - Git is a tool for tracking changes in files and directories. It organizes a repository: a "database" which keeps history of changes in a project. Git detects which project files were changed/added/removed and it knows how to memorize these changes in the project repository. But Git is not the tool to edit/visualize/analyze the files - for this purpose we use other tools (e.g. text editors, Python, R, etc.).
 
-## GitHub
+## GitHub with git 
 
 GitHub is a cloud-based web service where users can store, share and visualize their Git repositories. 
 
@@ -33,7 +32,7 @@ Some example repositories:
 
 First directory and first repository:
 
-- Let's assume that you have a project. All files of the project are located in a directory (possibly with subdirectories).
+- Let's assume that you have a project. All files of the project are located in a directory (possibly subdirectories).
 - First, a new Git **local repository** needs to be `initialized` for the project directory. In Git terminology the project directory is now called **working directory**. From now on, it will be possible to track changes in project files.
 - Changes are not tracked automatically. For each file which you want to track, you need to execute Git `add` command. Later, when you execute Git `commit` command, a snapshot of all previously added files will be stored in the local Git repository.
 - At any moment all committed files can be `checked out` (i.e. recreated in the working directory based on the local repository).
